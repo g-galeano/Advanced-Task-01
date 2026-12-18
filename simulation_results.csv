@@ -1,0 +1,7 @@
+phase,threads,successful_transactions,duplicate_orders,timeouts,throughput_per_second,average_latency_ms,accuracy
+unenforced,10,10,9,0,705.92,12.11,violation
+unenforced,100,100,99,0,2148.43,28.55,violation
+unenforced,1000,1000,999,0,1458.04,479.43,violation
+strict,10,1,0,3,12.96,47.14,valid
+strict,100,1,0,86,6.37,57.67,valid
+strict,1000,1,0,933.6,1.35,59.2,valid
